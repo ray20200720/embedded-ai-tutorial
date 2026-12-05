@@ -1,0 +1,14 @@
+# 自定義 YOLO 物件偵測資料集設定檔範本
+# 範例場景：智慧工廠安全帽與人員偵測
+
+path: ../datasets/factory_safety  # 資料集根目錄
+train: images/train               # 訓練集影像（相對於 path）
+val: images/val                   # 驗證集影像（相對於 path）
+test: images/test                 # 測試集影像（選填）
+
+# 類別定義
+names:
+  0: person
+  1: helmet
+  2: vest
+  3: no_helmet

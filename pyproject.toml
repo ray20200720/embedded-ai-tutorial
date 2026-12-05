@@ -1,0 +1,31 @@
+[project]
+name = "embedded-ai-tutorial"
+version = "0.1.0"
+description = "嵌入式 AI 應用學習教程專案：Python 感測器數據分析、OpenCV 機器視覺、YOLO 邊緣部署與 Edge AIoT 整合專題"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+dependencies = []
+
+[project.optional-dependencies]
+data = [
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "matplotlib>=3.8.0",
+]
+vision = [
+    "opencv-python>=4.9.0",
+    "numpy>=1.26.0",
+]
+yolo = [
+    "ultralytics>=8.3.0",
+    "onnx>=1.16.0",
+    "onnxruntime>=1.18.0",
+    "opencv-python>=4.9.0",
+]
+capstone = [
+    "ultralytics>=8.3.0",
+    "opencv-python>=4.9.0",
+]
+
+[tool.uv]
+package = false
