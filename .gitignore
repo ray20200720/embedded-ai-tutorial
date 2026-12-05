@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Data & AI models (large files)
+*.pt
+*.onnx
+*.hef
+*.dlc
+*.engine
+*.mp4
+*.avi
+data/*.csv
+runs/
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
